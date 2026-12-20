@@ -1,4 +1,4 @@
-namespace core;
+namespace game_rollback_core;
 
 import std;
 
