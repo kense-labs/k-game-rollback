@@ -1,6 +1,6 @@
 # k-game-rollback
 
-K1539 · 网络状态回滚 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1539 · 网络状态回滚 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 网络状态回滚环形快照恢复器，校验目标帧处于保留窗口 [latest-window+1, latest] 内并计算需重仿真的帧数。
 
@@ -11,7 +11,7 @@ K1539 · 网络状态回滚 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_rollback;`：
 
 ```sh
-k add kense-labs/k-game-rollback --version "^0.1.0"
+k add kense-labs/k-game-rollback --version "^0.1.1"
 k lock
 k audit
 ```
