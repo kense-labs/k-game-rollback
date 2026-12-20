@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 网络状态回滚环形快照恢复器，校验目标帧处于保留窗口 [latest-window+1, latest] 内并计算需重仿真的帧数。",
+  "domain": "最新帧号、窗口大小与目标回滚帧号共 24 组回滚验证。",
+  "mutant": [
+    "    if target_tick < min_tick || target_tick > req.latest_tick {",
+    "    if target_tick < min_tick - 5 || target_tick > req.latest_tick {"
+  ]
+}
