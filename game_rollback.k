@@ -15,14 +15,14 @@ struct RollbackResult {
     resim_frames:  i64  = 0,
 }
 
-fn rollback_diagnostic(rc: i64) -> const u8[:] {
+inline fn rollback_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_rollback_window"; }
     if rc == 2 { return "target_tick_outside_window"; }
     return "unknown_error";
 }
 
-fn restore_tick(req: RollbackSpec&, target_tick: i64) -> RollbackResult {
+inline fn restore_tick(req: RollbackSpec&, target_tick: i64) -> RollbackResult {
     if req.latest_tick < 0 || req.window_size <= 0 || req.window_size > 64 {
         return RollbackResult { ok: false, rc: 1, .. };
     }
